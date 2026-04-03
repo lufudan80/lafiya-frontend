@@ -447,7 +447,7 @@ const Analytics = () => {
                 <p>Status: Encrypted & Verified | Integrity: 100%</p>
               </div>
               <div className="qr-handshake no-print">
-                <QRCodeSVG value={JSON.stringify({id: familyData.id})} size={50} />
+                <QRCodeSVG value={`https://lafiya-frontend.onrender.com/family/${familyData.id}`} size={50} />
                 <small>DOCTOR SCAN</small>
               </div>
             </div>
