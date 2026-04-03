@@ -450,9 +450,15 @@ const Analytics = () => {
                 {/* 🛡️ EXPERT FIX: This creates a clickable, high-resolution web link */}
 <QRCodeSVG 
   value={`https://lafiya-frontend.onrender.com/family/${familyData.id}`} 
-  size={128}           // Larger size is easier for doctors to scan
-  level={"H"}          // "High" error correction (works even if screen is blurry)
-  includeMargin={true} // Adds a white border so the phone camera finds it faster
+  size={150}           // Larger is faster for the camera to "grab"
+  level={"H"}          // Highest level of data density
+  includeMargin={true} // White border helps the camera focus instantly
+  imageSettings={{
+    src: "/favicon.svg", // Optional: Put your logo in the middle!
+    height: 30,
+    width: 30,
+    excavate: true,
+  }}
 />
                 <small>DOCTOR SCAN</small>
               </div>
