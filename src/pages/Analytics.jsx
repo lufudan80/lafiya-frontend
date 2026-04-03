@@ -447,7 +447,13 @@ const Analytics = () => {
                 <p>Status: Encrypted & Verified | Integrity: 100%</p>
               </div>
               <div className="qr-handshake no-print">
-                <QRCodeSVG value={`https://lafiya-frontend.onrender.com/family/${familyData.id}`} size={50} />
+                {/* 🛡️ EXPERT FIX: This creates a clickable, high-resolution web link */}
+<QRCodeSVG 
+  value={`https://lafiya-frontend.onrender.com/family/${familyData.id}`} 
+  size={128}           // Larger size is easier for doctors to scan
+  level={"H"}          // "High" error correction (works even if screen is blurry)
+  includeMargin={true} // Adds a white border so the phone camera finds it faster
+/>
                 <small>DOCTOR SCAN</small>
               </div>
             </div>
