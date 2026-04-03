@@ -49,7 +49,7 @@ function App() {
           <Route path="/analytics" element={<Analytics />} />
 
           {/* 🩺 NEW: The Doctor's Portal Route */}
-          <Route path="/doctor/:id" element={<DoctorView />} />
+          <Route path="/family/:id" element={<DoctorView />} />
           
         </Routes>
       </div>
